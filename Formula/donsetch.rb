@@ -2,26 +2,26 @@
 class Donsetch < Formula
   desc "Web fetch, search and crawl for AI agents: stealthy, keyless, token-efficient MCP server"
   homepage "https://github.com/dondai44423/donsetch"
-  version "5.9.2"
+  version "5.9.3"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.2/donsetch-darwin-x64.tar.gz"
-      sha256 "5a906e549052ef883cf2feaa1e6bc0794e9b71664c5c8b0c54fb86aa9dfce58c"
+      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.3/donsetch-darwin-x64.tar.gz"
+      sha256 "c34978652755132f237fe6c64577417209b0fdbc6a4300117b847f4d16ea397d"
     else
-      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.2/donsetch-darwin-arm64.tar.gz"
-      sha256 "5f70439e5a3a09d56764371da42f799da0f04268cb17b3fb76fdb534445fde02"
+      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.3/donsetch-darwin-arm64.tar.gz"
+      sha256 "5f8850a440ac206a0f5339a8666578a509052f0e4e6947a01f03e211289dbd0d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.2/donsetch-linux-x64.tar.gz"
-      sha256 "4aeedb46c9fe60595ca0971e3cf49d549354ffed2d7a0a05bc1ffe836d86da63"
+      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.3/donsetch-linux-x64.tar.gz"
+      sha256 "1aaa4e51aa8dcf37baddd973db926736fcf366554884edd62067a9edc0b66bc3"
     else
-      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.2/donsetch-linux-arm64.tar.gz"
-      sha256 "b58752365ea23d39b632a6581c599002584cd980f9950e82a751d34562f3c3c7"
+      url "https://github.com/dondai44423/donsetch/releases/download/v5.9.3/donsetch-linux-arm64.tar.gz"
+      sha256 "b13529c7d9933ca72004b41ab2afaf1f2898a9548cf3ac49b9c794ecf6b8a733"
     end
   end
 
